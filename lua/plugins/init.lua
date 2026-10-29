@@ -16,7 +16,7 @@ return {
 	-- tools
 	{'nvim-telescope/telescope.nvim', tag = 'v0.2.1',
 	requires = { {'nvim-lua/plenary.nvim'} },},
-	{ 'smithbm2316/centerpad.nvim' },
+	{ "shortcuts/no-neck-pain.nvim", version = "*" },
 
 	-- catppuccin (theme integration)
 	{ "catppuccin/nvim", name = "catppuccin", priority = 1000 },
